@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "category": "factual",
+      "question": "What is the capital of France?",
+      "expected_answer": "Paris"
+    },
+    {
+      "id": "q2",
+      "category": "factual",
+      "question": "What year did World War II end?",
+      "expected_answer": "1945"
+    },
+    {
+      "id": "q3",
+      "category": "factual",
+      "question": "What is the chemical symbol for water?",
+      "expected_answer": "H2O"
+    },
+    {
+      "id": "q4",
+      "category": "factual",
+      "question": "Who wrote Romeo and Juliet?",
+      "expected_answer": "William Shakespeare"
+    },
+    {
+      "id": "q5",
+      "category": "factual",
+      "question": "What is the largest planet in our solar system?",
+      "expected_answer": "Jupiter"
+    },
+    {
+      "id": "q6",
+      "category": "coding",
+      "question": "Write a Python function to reverse a string.",
+      "expected_answer": "def reverse_string(s): return s[::-1]"
+    },
+    {
+      "id": "q7",
+      "category": "coding",
+      "question": "Write a Python function to check if a number is even.",
+      "expected_answer": "def is_even(n): return n % 2 == 0"
+    },
+    {
+      "id": "q8",
+      "category": "coding",
+      "question": "Write a Python function to find the maximum value in a list.",
+      "expected_answer": "def find_max(lst): return max(lst)"
+    },
+    {
+      "id": "q9",
+      "category": "explanation",
+      "question": "Explain what an API is in simple terms.",
+      "expected_answer": "An API is a way for different software programs to communicate with each other."
+    },
+    {
+      "id": "q10",
+      "category": "explanation",
+      "question": "Explain what a variable is in programming.",
+      "expected_answer": "A variable is a named container that stores a value in a program."
+    }
+  ]
+}
